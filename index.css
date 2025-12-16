@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.Title_Desc{
+    background-color: #ff2929c0 ;
+    height: 78vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+}
+
+.Title_Desc h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.Title_Desc p{
+    font-size: 24px;
+    width: 60%;
+    text-align: center;
+}
+
+.rodape{
+    margin-top: 20px;
+    background:#b11c1cc0;
+    text-align: center;
+    padding: 10px;
+    font-style: italic;
+    font-size: 16px;
+}
